@@ -1,4 +1,3 @@
-# **Integrantes curso Arquitecturas Ágiles de Software**
 
 | Nombre | Correo|
 | --- | --- |
