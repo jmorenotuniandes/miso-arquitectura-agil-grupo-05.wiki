@@ -1,8 +1,8 @@
-#### Historias de Arquitectura
-[Listado de Historias de Arquitectura](Listado)
+### Historias de Arquitectura
+#### [Listado de Historias de Arquitectura](ListadoHA)
 ----------
-#### Visión de Arquitectura
+### Visión de Arquitectura
 ----------
-#### Diagramas
+### Diagramas
 ----------
 
