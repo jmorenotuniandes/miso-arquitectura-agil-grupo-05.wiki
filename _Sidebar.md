@@ -4,7 +4,7 @@
 ----------
 ### Sprint 2 
 ### Backlog Historias de Arquitectura Seguridad
-#### [Listado de Historias de Arquitectura](Sprint-2)
+#### [Listado de Historias de Arquitectura](https://github.com/jmorenotuniandes/miso-arquitectura-agil-grupo-05/projects)
 ---------
 ### Diagramas
 ----------
